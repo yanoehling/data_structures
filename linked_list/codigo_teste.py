@@ -1,0 +1,17 @@
+from lista_encadeada_estendida import ListaEstendida
+
+l = ListaEstendida(4)
+l.inserir(1)
+l.inserir(2)
+l.inserir(3)
+l.inserir(4)
+l.inserir(5)
+l.inserir(6)
+l.inserir(7)
+l.lista.prt()
+print("Elemento na posicao 3:", l.acessaNaPosicao(3))
+print("Quant total de elementos:", l.contaElementos())
+print()
+print("Removendo elemento da posicao 4 ...")
+l.removerNaPosicao(4)
+l.lista.prt()
